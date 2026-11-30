@@ -5,8 +5,14 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center; 
+    
+}
+header nav{
+    gap:30px;
 }
 
 .indice {
     color: white;
+    text-decoration: none;
+    margin-left: 15px;
 }
