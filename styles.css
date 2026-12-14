@@ -22,6 +22,7 @@ body {
   color: white;
   margin: 0;
   font-family: Arial, sans-serif;
+  height: 100vh;
 }
 
 .fila {
@@ -33,4 +34,8 @@ body {
 
 .fila img {
   width: 13.5%;
+}
+
+.fila img:hover {
+  width: 15%
 }
