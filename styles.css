@@ -5,14 +5,13 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center; 
-    
 }
 
 header nav{
     gap:30px;
 }
 
-.sarandonga {
+.sarandonga { /**no se que ponerle a esto de nombre**/
   margin-top: 4%;
 }
 
