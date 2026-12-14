@@ -1,16 +1,19 @@
 header {
-    background-color: rgb(38, 44, 44);
-    color: white;
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center; 
+  background-color: rgb(38, 44, 44);
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  display: block;
+    
 }
-p, h1, h2 {
+p, h1, h2, h3 {
   padding: 15px;
 }
 header nav{
-    gap:30px;
+  gap:30px;
+  display: flex;
 }
 
 .sarandonga { /**no se que ponerle a esto de nombre**/
