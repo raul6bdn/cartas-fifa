@@ -6,7 +6,9 @@ header {
     justify-content: space-between;
     align-items: center; 
 }
-
+p, h1, h2 {
+  padding: 15px;
+}
 header nav{
     gap:30px;
 }
